@@ -8,7 +8,7 @@ const i18nComplete = {
         
         // Privacy Policy Page — révision du 2026-09-26, écrite d'après le code (politique vérifiée clé par clé)
         privacy_title: "Privacy Policy",
-        pp_updated: "Last updated: 7 December 2026",
+        pp_updated: "Last updated: 13 December 2026",
         pp_s1_title: "1. Who we are",
         pp_s1_p1: "RESQ+ is published by <strong>Sornsawan Ltd.</strong>, a company registered in Thailand. It is the data controller for the personal data described in this policy. Contact: <a href=\"mailto:sales@sornsawan.com\">sales@sornsawan.com</a>.",
         pp_s1_p2: "RESQ+ helps in an emergency; it does not replace the emergency services. In a life-threatening situation, always call your local emergency number.",
@@ -303,7 +303,7 @@ const i18nComplete = {
         
         // Privacy Policy Page — révision du 2026-09-26, écrite d'après le code (politique vérifiée clé par clé)
         privacy_title: "Politique de confidentialité",
-        pp_updated: "Dernière mise à jour : 7 décembre 2026",
+        pp_updated: "Dernière mise à jour : 13 décembre 2026",
         pp_s1_title: "1. Qui nous sommes",
         pp_s1_p1: "RESQ+ est édité par <strong>Sornsawan Ltd.</strong>, société enregistrée en Thaïlande, responsable du traitement des données personnelles décrites ici. Contact : <a href=\"mailto:sales@sornsawan.com\">sales@sornsawan.com</a>.",
         pp_s1_p2: "RESQ+ aide en cas d'urgence ; il ne remplace pas les secours. En cas de danger vital, appelez toujours le numéro d'urgence local.",
@@ -720,7 +720,7 @@ const i18nComplete = {
         
         // Privacy Policy Page — révision du 2026-09-26, écrite d'après le code (politique vérifiée clé par clé)
         privacy_title: "นโยบายความเป็นส่วนตัว",
-        pp_updated: "อัปเดตล่าสุด: 7 ธันวาคม 2026",
+        pp_updated: "อัปเดตล่าสุด: 13 ธันวาคม 2026",
         pp_s1_title: "1. เราคือใคร",
         pp_s1_p1: "RESQ+ เผยแพร่โดย <strong>Sornsawan Ltd.</strong> บริษัทที่จดทะเบียนในประเทศไทย ซึ่งเป็นผู้ควบคุมข้อมูลส่วนบุคคลตามที่ระบุในนโยบายนี้ ติดต่อ: <a href=\"mailto:sales@sornsawan.com\">sales@sornsawan.com</a>",
         pp_s1_p2: "RESQ+ ช่วยเหลือในยามฉุกเฉิน แต่ไม่สามารถใช้แทนหน่วยบริการฉุกเฉินได้ ในสถานการณ์ที่เป็นอันตรายถึงชีวิต ให้โทรหาหมายเลขฉุกเฉินในพื้นที่ของคุณเสมอ",
