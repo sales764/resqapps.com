@@ -7,7 +7,7 @@
     const TERMS = {
         fr: {
             tos_title: "Conditions d'utilisation",
-            tos_updated: "<strong>Dernière mise à jour :</strong> 7 octobre 2026",
+            tos_updated: "<strong>Dernière mise à jour :</strong> 19 décembre 2026",
             tos_h1: "1. Acceptation des conditions",
             tos_p1: "En accédant à l'application d'urgence RESQ+ et en l'utilisant, vous acceptez les présentes conditions d'utilisation et vous vous engagez à les respecter.",
             tos_h2: "2. Utilisation du service",
@@ -41,7 +41,7 @@
         },
         th: {
             tos_title: "ข้อกำหนดการใช้งาน",
-            tos_updated: "<strong>อัปเดตล่าสุด:</strong> 7 ตุลาคม 2026",
+            tos_updated: "<strong>อัปเดตล่าสุด:</strong> 19 ธันวาคม 2026",
             tos_h1: "1. การยอมรับข้อกำหนด",
             tos_p1: "เมื่อเข้าถึงและใช้งานแอปพลิเคชันเหตุฉุกเฉิน RESQ+ ถือว่าคุณยอมรับและตกลงที่จะปฏิบัติตามข้อกำหนดการใช้งานนี้",
             tos_h2: "2. การใช้บริการ",
